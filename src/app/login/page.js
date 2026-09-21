@@ -3,11 +3,13 @@
 import { useState } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { 
   Lock, 
   Mail, 
   AlertCircle,
-  ArrowRight
+  ArrowRight,
+  ArrowLeft
 } from "lucide-react";
 
 export default function LoginPage() {
@@ -52,6 +54,16 @@ export default function LoginPage() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-brand-orange-500/10 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
+        <div className="mb-4 flex justify-start">
+          <Link
+            href="/"
+            className="inline-flex items-center text-xs font-semibold text-slate-400 hover:text-white transition-colors bg-slate-900/60 border border-slate-800 px-3 py-1.5 rounded-full backdrop-blur-sm"
+          >
+            <ArrowLeft className="w-3.5 h-3.5 mr-1.5" />
+            <span>Back to Ministry Portals</span>
+          </Link>
+        </div>
+
         <div className="flex flex-col items-center">
           <Image
             src="https://res.cloudinary.com/yttbshx3/image/upload/v1782975092/icon_logo_kajuv5.png"
