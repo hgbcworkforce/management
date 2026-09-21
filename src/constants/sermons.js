@@ -1,3 +1,5 @@
+const R2_BASE = "https://pub-ffec17e2b77647918e19dcfc4391efb3.r2.dev";
+
 export const defaultSermons = [
   {
     id: 1,
@@ -6,9 +8,9 @@ export const defaultSermons = [
     date: "2026-01-01",
     bibleText: "1 Samuel 12:6, Deuteronomy 1:12",
     category: "The Supernatural",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/year-of-supanatural-advancement.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/year-of-supanatural-advancement.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/january/Year of Supernatural Advancement.mp3",
+    audioSource: `${R2_BASE}/audio/2026/january/Year of Supernatural Advancement.mp3`,
   },
   {
     id: 2,
@@ -17,9 +19,9 @@ export const defaultSermons = [
     date: "2026-01-04",
     bibleText: "1 Samuel 12:6, Deuteronomy 1:12",
     category: "The Supernatural",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/supernatural-advancement.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/supernatural-advancement.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/january/Supernatural Advancement.mp3",
+    audioSource: `${R2_BASE}/audio/2026/january/Supernatural Advancement.mp3`,
   },
   {
     id: 3,
@@ -28,9 +30,9 @@ export const defaultSermons = [
     date: "2026-02-01",
     bibleText: "Galatians 5:23",
     category: "Garden of The Spirit",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/self-control-ii.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/self-control-ii.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/february/Self_Control_II.mp3",
+    audioSource: `${R2_BASE}/audio/2026/february/Self_Control_II.mp3`,
   },
   {
     id: 4,
@@ -39,9 +41,9 @@ export const defaultSermons = [
     date: "2026-02-18",
     bibleText: "Proverbs 25:28",
     category: "Garden of The Spirit",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/self-control-iii.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/self-control-iii.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/february/Self_Control_III.mp3",
+    audioSource: `${R2_BASE}/audio/2026/february/Self_Control_III.mp3`,
   },
   {
     id: 5,
@@ -50,9 +52,9 @@ export const defaultSermons = [
     date: "2026-03-01",
     bibleText: "Joshua 1:8",
     category: "The Supernatural",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/bible_study.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/bible_study.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/march/Keys_to_Advancement.mp3",
+    audioSource: `${R2_BASE}/audio/2026/march/Keys_to_Advancement.mp3`,
   },
   {
     id: 6,
@@ -61,9 +63,9 @@ export const defaultSermons = [
     date: "2026-03-04",
     bibleText: "Luke 10:39",
     category: "Fellowship",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/bible_study.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/bible_study.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/march/Sitting_at_His_Feet.mp3",
+    audioSource: `${R2_BASE}/audio/2026/march/Sitting_at_His_Feet.mp3`,
   },
   {
     id: 7,
@@ -72,9 +74,9 @@ export const defaultSermons = [
     date: "2026-03-08",
     bibleText: "Nehemiah 2:17",
     category: "Restoration",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/rebuilding-broken-walls-1.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/rebuilding-broken-walls-1.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/march/Rebuilding_Broken_Walls_Part_1.mp3",
+    audioSource: `${R2_BASE}/audio/2026/march/Rebuilding_Broken_Walls_Part_1.mp3`,
   },
   {
     id: 8,
@@ -83,8 +85,8 @@ export const defaultSermons = [
     date: "2026-03-11",
     bibleText: "Psalm 16:11",
     category: "Fellowship",
-    coverPhoto: "https://www.media.hgbcinfluencers.org/sermon_image/2026/bible_study.jpeg",
+    coverPhoto: `${R2_BASE}/sermon_image/2026/bible_study.jpeg`,
     featureStatus: true,
-    audioSource: "https://www.media.hgbcinfluencers.org/audio/2026/march/Cultivating_His_Presence.mp3",
+    audioSource: `${R2_BASE}/audio/2026/march/Cultivating_His_Presence.mp3`,
   }
 ];
